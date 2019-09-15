@@ -1,1 +1,1 @@
-Welcome to the Handwritten-Digit-Recognition wiki!
+**Welcome to the Wiki of the project!**
